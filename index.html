@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Discovering — Descubra seu talento</title>
+  <meta name="description" content="Discovering ajuda você a descobrir suas aptidões com um teste rápido, explorar áreas e dar os primeiros passos.">
+  <link rel="icon" href="img/logo-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site">
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="Discovering, página inicial"><span class="brand-mark"><img src="img/logo-icon.png" alt="" width="26" height="26"></span>Discovering</a>
+      <nav aria-label="Principal">
+        <ul>
+          <li><a class="link" href="#como-funciona">Como funciona</a></li>
+          <li><a class="link" href="#teste">Teste</a></li>
+          <li><a class="link" href="#explorar">Explorar áreas</a></li>
+          <li><a class="link" href="#contato">Contato</a></li>
+          <li><a class="link" href="login.html">Entrar</a></li>
+        </ul>
+      </nav>
+      <div class="tools">
+        <button class="icon-btn" id="themeBtn" aria-label="Alternar modo claro e escuro" aria-pressed="false">🌙</button>
+        <button class="icon-btn" id="a11yBtn" aria-expanded="false" aria-controls="a11yPanel" aria-label="Abrir opções de acessibilidade">♿</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Painel de acessibilidade -->
+  <aside class="a11y-panel" id="a11yPanel" hidden aria-label="Opções de acessibilidade">
+    <h2>Acessibilidade</h2>
+    <div class="a11y-row"><span>Tamanho da fonte</span>
+      <span><button class="icon-btn" id="fontMinus" aria-label="Diminuir fonte">A−</button> <button class="icon-btn" id="fontPlus" aria-label="Aumentar fonte">A+</button></span></div>
+    <div class="a11y-row"><span>Modo escuro</span><button class="switch" id="darkSwitch" aria-pressed="false">Desligado</button></div>
+    <div class="a11y-row"><span>Alto contraste</span><button class="switch" id="contrastSwitch" aria-pressed="false">Desligado</button></div>
+    <div class="a11y-row"><span>Reduzir animações</span><button class="switch" id="motionSwitch" aria-pressed="false">Desligado</button></div>
+    <div class="a11y-row" style="border:0"><button class="btn secondary" id="resetA11y">Restaurar padrão</button></div>
+  </aside>
+
+  <main id="conteudo">
+    <!-- HERO + CARROSSEL -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Teste gratuito • 3 minutos</span>
+          <h1>Descubra o <span>talento</span> que já existe em você.</h1>
+          <p class="section-sub">Muita gente não sabe em que é boa porque nunca teve a chance de experimentar. O Discovering faz perguntas simples sobre o seu dia a dia e mostra áreas, hobbies e primeiros passos que combinam com você.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#teste">Fazer o teste agora</a>
+            <a class="btn secondary" href="#explorar">Explorar áreas</a>
+          </div>
+          <div class="stats" aria-label="Números do Discovering">
+            <div><strong>10</strong>perguntas rápidas</div>
+            <div><strong>6</strong>perfis de talento</div>
+            <div><strong>24</strong>áreas para explorar</div>
+          </div>
+        </div>
+
+        <div class="carousel" id="carousel" role="region" aria-roledescription="carrossel" aria-label="Histórias de descoberta">
+          <div class="slides" id="slides">
+            <figure class="slide" style="margin:0" aria-label="1 de 3">
+              <svg viewBox="0 0 640 400" role="img" aria-label="Ilustração de uma lâmpada acesa sobre um caminho">
+                <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1D4ED8"/><stop offset="1" stop-color="#0F766E"/></linearGradient></defs>
+                <rect width="640" height="400" fill="url(#g1)"/>
+                <circle cx="320" cy="160" r="90" fill="#F59E0B" opacity=".25"/><circle cx="320" cy="160" r="58" fill="#F59E0B"/>
+                <rect x="296" y="212" width="48" height="26" rx="6" fill="#FDE68A"/>
+                <path d="M0 400 Q320 270 640 400Z" fill="#1E1B4B" opacity=".55"/>
+                <g stroke="#FDE68A" stroke-width="5" stroke-linecap="round"><path d="M320 52v-22M404 78l16-16M236 78l-16-16M430 160h24M210 160h-24"/></g>
+              </svg>
+              <figcaption><strong>Tudo começa com uma pergunta</strong><span>"Do que eu gosto de verdade?" — e o Discovering ajuda a respondê-la.</span></figcaption>
+            </figure>
+            <figure class="slide" style="margin:0" aria-label="2 de 3">
+              <svg viewBox="0 0 640 400" role="img" aria-label="Ilustração de formas geométricas coloridas representando talentos diferentes">
+                <rect width="640" height="400" fill="#EEF3FC"/>
+                <circle cx="170" cy="200" r="90" fill="#1D4ED8"/><rect x="270" y="110" width="170" height="170" rx="24" fill="#0F766E"/>
+                <polygon points="520,100 600,260 440,260" fill="#F59E0B"/>
+                <circle cx="170" cy="200" r="36" fill="#FFFFFF" opacity=".8"/><rect x="318" y="158" width="74" height="74" rx="14" fill="#FFFFFF" opacity=".8"/>
+                <path d="M120 330h400" stroke="#1F2937" stroke-width="6" stroke-linecap="round" opacity=".5"/>
+              </svg>
+              <figcaption><strong>Cada pessoa tem um perfil diferente</strong><span>Criativo, analítico, comunicador, construtor, líder ou cuidador.</span></figcaption>
+            </figure>
+            <figure class="slide" style="margin:0" aria-label="3 de 3">
+              <svg viewBox="0 0 640 400" role="img" aria-label="Ilustração de degraus subindo até uma bandeira">
+                <rect width="640" height="400" fill="#FAF8F5"/>
+                <rect x="80" y="300" width="110" height="60" fill="#1D4ED8"/><rect x="190" y="250" width="110" height="110" fill="#0F766E"/>
+                <rect x="300" y="200" width="110" height="160" fill="#1D4ED8"/><rect x="410" y="150" width="110" height="210" fill="#0F766E"/>
+                <path d="M465 150V70" stroke="#1F2937" stroke-width="6"/><path d="M465 70l70 24-70 24z" fill="#F59E0B"/>
+              </svg>
+              <figcaption><strong>Do resultado ao primeiro passo</strong><span>Você recebe sugestões práticas para começar ainda hoje.</span></figcaption>
+            </figure>
+          </div>
+          <button class="car-btn prev" id="prev" aria-label="Slide anterior">‹</button>
+          <button class="car-btn next" id="next" aria-label="Próximo slide">›</button>
+          <div class="car-ctrl" id="dots"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMO FUNCIONA: cartões explicativos -->
+    <section id="como-funciona">
+      <div class="container">
+        <h2>Como funciona</h2>
+        <p class="section-sub">Três passos simples, sem cadastro obrigatório.</p>
+        <div class="grid steps" style="margin-top:2.5rem">
+          <article class="card"><span class="step-n" aria-hidden="true">1</span><div class="ico" aria-hidden="true">📝</div><h3>Responda o teste</h3><p>10 situações do dia a dia. Não há resposta certa ou errada: escolha o que mais parece com você.</p></article>
+          <article class="card"><span class="step-n" aria-hidden="true">2</span><div class="ico" aria-hidden="true">📊</div><h3>Veja seu perfil</h3><p>Mostramos seu perfil principal e o quanto você combina com cada um dos 6 perfis de talento.</p></article>
+          <article class="card"><span class="step-n" aria-hidden="true">3</span><div class="ico" aria-hidden="true">🚀</div><h3>Dê o primeiro passo</h3><p>Receba ideias de áreas, projetos pequenos e cursos gratuitos para experimentar na prática.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTE -->
+    <section id="teste" class="alt">
+      <div class="container">
+        <h2>Teste de talentos</h2>
+        <p class="section-sub">Responda com sinceridade. Seu resultado fica salvo apenas neste navegador.</p>
+        <div class="quiz-box" id="quizBox" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- EXPLORAR ÁREAS: abas + busca -->
+    <section id="explorar">
+      <div class="container">
+        <h2>Explore áreas e atividades</h2>
+        <p class="section-sub">Pesquise por palavra-chave ou filtre por perfil para conhecer o que cada área envolve.</p>
+        <div class="field" style="margin-top:1.25rem">
+          <label for="busca">Pesquisar áreas</label>
+          <input class="search" id="busca" type="search" placeholder="Ex.: design, programação, ensino…" autocomplete="off">
+        </div>
+        <div class="tabs" role="tablist" aria-label="Filtrar por perfil" id="tabs"></div>
+        <p class="sr-only" id="resultCount" aria-live="polite"></p>
+        <div class="grid" id="areaGrid" role="tabpanel"></div>
+        <p class="empty" id="empty" hidden>Nenhuma área encontrada. Tente outra palavra.</p>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="alt">
+      <div class="container contact-grid">
+        <div>
+          <h2>Fale com a gente</h2>
+          <p class="section-sub">Dúvidas, sugestões ou quer contar sua história de descoberta? Escreva para nós.</p>
+          <article class="card"><div class="ico" aria-hidden="true">💡</div><h3>Dica</h3><p>Se o resultado do teste não pareceu com você, refaça com calma. Talentos também mudam com o tempo e com a prática.</p></article>
+        </div>
+        <form class="form" id="contactForm" novalidate>
+          <div class="field"><label for="nome">Nome</label><input id="nome" name="nome" type="text" autocomplete="name" required><div class="err" id="e-nome" role="alert"></div></div>
+          <div class="field"><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" required><div class="err" id="e-email" role="alert"></div></div>
+          <div class="field"><label for="assunto">Assunto</label>
+            <select id="assunto" name="assunto"><option>Dúvida</option><option>Sugestão</option><option>Elogio</option><option>Reportar problema</option></select></div>
+          <div class="field"><label for="msg">Mensagem</label><textarea id="msg" name="msg" required></textarea><div class="err" id="e-msg" role="alert"></div></div>
+          <button class="btn" type="submit">Enviar mensagem</button>
+          <div class="ok" id="formOk" role="status" hidden></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="container">
+      <div class="foot-grid">
+        <div><a class="brand" href="index.html"><span class="brand-mark"><img src="img/logo-icon.png" alt="" width="26" height="26"></span>Discovering</a><p style="margin-top:.75rem;color:var(--muted)">Projeto acadêmico da disciplina Desenvolvimento de Interfaces. O teste é uma ferramenta de autoconhecimento e não substitui orientação profissional.</p></div>
+        <div><h3 style="font-size:1rem">Navegação</h3><ul><li><a href="#teste">Teste</a></li><li><a href="#explorar">Explorar áreas</a></li><li><a href="#contato">Contato</a></li><li><a href="login.html">Entrar</a></li></ul></div>
+        <div><h3 style="font-size:1rem">Acessibilidade</h3><ul><li>Seguimos o padrão WCAG 2.2 AA</li><li>Navegação por teclado</li><li>Modo escuro e alto contraste</li></ul></div>
+      </div>
+      <p class="copy">© 2026 Discovering. Feito por Matheus.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

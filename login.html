@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Entrar — Discovering</title>
+  <link rel="icon" href="img/logo-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site">
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="Discovering, página inicial"><span class="brand-mark"><img src="img/logo-icon.png" alt="" width="26" height="26"></span>Discovering</a>
+      <div class="tools">
+        <a class="btn secondary" href="index.html">← Voltar</a>
+        <button class="icon-btn" id="themeBtn" aria-label="Alternar modo claro e escuro" aria-pressed="false">🌙</button>
+        <button class="icon-btn" id="a11yBtn" aria-expanded="false" aria-controls="a11yPanel" aria-label="Abrir opções de acessibilidade">♿</button>
+      </div>
+    </div>
+  </header>
+
+  <aside class="a11y-panel" id="a11yPanel" hidden aria-label="Opções de acessibilidade">
+    <h2>Acessibilidade</h2>
+    <div class="a11y-row"><span>Tamanho da fonte</span>
+      <span><button class="icon-btn" id="fontMinus" aria-label="Diminuir fonte">A−</button> <button class="icon-btn" id="fontPlus" aria-label="Aumentar fonte">A+</button></span></div>
+    <div class="a11y-row"><span>Modo escuro</span><button class="switch" id="darkSwitch" aria-pressed="false">Desligado</button></div>
+    <div class="a11y-row"><span>Alto contraste</span><button class="switch" id="contrastSwitch" aria-pressed="false">Desligado</button></div>
+    <div class="a11y-row"><span>Reduzir animações</span><button class="switch" id="motionSwitch" aria-pressed="false">Desligado</button></div>
+    <div class="a11y-row" style="border:0"><button class="btn secondary" id="resetA11y">Restaurar padrão</button></div>
+  </aside>
+
+  <main id="conteudo" class="login-wrap">
+    <div class="login-card">
+      <h1 style="font-size:1.8rem">Entrar no Discovering</h1>
+      <p class="section-sub">Salve seus resultados e acompanhe sua evolução. (Demonstração: nenhum dado é enviado a um servidor.)</p>
+      <form class="form" id="loginForm" novalidate style="max-width:none">
+        <div class="field"><label for="lemail">E-mail</label><input id="lemail" type="email" autocomplete="email" required><div class="err" id="e-lemail" role="alert"></div></div>
+        <div class="field"><label for="lpass">Senha</label>
+          <div class="pw-wrap"><input id="lpass" type="password" autocomplete="current-password" required minlength="6"><button type="button" class="icon-btn" id="showPw" aria-label="Mostrar senha" aria-pressed="false">👁</button></div>
+          <div class="err" id="e-lpass" role="alert"></div></div>
+        <label style="display:flex;gap:.5rem;align-items:center"><input type="checkbox" id="remember" style="width:20px;height:20px"> Lembrar de mim</label>
+        <button class="btn" type="submit">Entrar</button>
+        <div class="ok" id="loginOk" role="status" hidden></div>
+        <p style="margin:0">Ainda não tem conta? <a href="#" id="signup">Criar conta</a></p>
+      </form>
+    </div>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>
