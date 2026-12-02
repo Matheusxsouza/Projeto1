@@ -3,7 +3,7 @@
 Site desenvolvido como Projeto Final da disciplina **Desenvolvimento de Interfaces (2/2026)**, ministrada pelo Prof. Dr. Felipe Batista da Silva.
 
 > **Autor:** Matheus — Engenharia de Software
-> **RA:** _(preencher)_
+> 
 > **Link do site:** _(preencher com o link do GitHub Pages)_
 > **Repositório:** _(preencher com o link do GitHub)_
 
