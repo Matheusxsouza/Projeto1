@@ -2,8 +2,8 @@
 
 Site desenvolvido como Projeto Final da disciplina **Desenvolvimento de Interfaces (2/2026)**, ministrada pelo Prof. Dr. Felipe Batista da Silva.
 
-> **Autor:** Matheus — Engenharia de Software
-> 
+> **Autor:** Matheus Ximenes de Souza — Engenharia de Software
+> **RA:** 22606221
 > **Link do site:** _(preencher com o link do GitHub Pages)_
 > **Repositório:** _(preencher com o link do GitHub)_
 
@@ -32,7 +32,7 @@ Os perfis foram inspirados, de forma livre e simplificada, na teoria dos interes
 
 ## 2. Funcionalidades
 
-- **Carrossel** de imagens (ilustrações em SVG) com botões, indicadores e navegação por teclado (setas).
+- **Carrossel** com 9 imagens (ilustrações em SVG na pasta `img/`): 3 de apresentação e 1 para cada perfil de talento. Tem botões, indicadores, legenda e navegação por teclado (setas).
 - **Cartões explicativos** ("Como funciona") em 3 passos.
 - **Teste de talentos** com barra de progresso, botão de voltar, resultado com gráfico de barras e primeiros passos. O resultado é salvo no `localStorage` do navegador.
 - **Abas de pesquisa**: filtro por perfil (abas) combinado com busca por palavra-chave, sobre 24 áreas.
@@ -56,7 +56,8 @@ discovering/
 ├── js/
 │   └── script.js       # Tema, acessibilidade, carrossel, teste, abas/busca, formulários
 ├── img/
-│   └── logo-icon.png   # Logo (ícone) com fundo transparente
+│   ├── logo-icon.png   # Logo (ícone) com fundo transparente
+│   └── slide-1.svg … slide-9.svg   # Imagens do carrossel
 └── README.md
 ```
 
@@ -163,4 +164,5 @@ Amarelo `#FFFF00` sobre preto `#000000`: 19,56:1 (nível AAA).
 - MDN Web Docs. https://developer.mozilla.org/pt-BR/
 - HELLER, Eva. *A psicologia das cores*. Gustavo Gili, 2013.
 - HOLLAND, John L. *Making Vocational Choices*. 3. ed. Psychological Assessment Resources, 1997.
-- Código e textos desenvolvidos com auxílio do assistente de IA **Claude (Anthropic)**, revisados e testados pelo autor.
+- Código e textos desenvolvidos com auxílio das IAs **Claude (Anthropic)**, **ChatGPT (OpenAI)** e **Gemini (Google)**, revisados e testados pelo autor.
+- Editor de código: Visual Studio Code.

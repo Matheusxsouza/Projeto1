@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Dois balões de conversa representando o perfil comunicador"><rect width="640" height="400" fill="#F0FDFA"/>
+<path d="M90 90h290a30 30 0 0 1 30 30v100a30 30 0 0 1-30 30H220l-70 56v-56H90a30 30 0 0 1-30-30V120a30 30 0 0 1 30-30z" fill="#1D4ED8"/>
+<rect x="110" y="130" width="230" height="14" rx="7" fill="#fff"/><rect x="110" y="165" width="170" height="14" rx="7" fill="#fff" opacity=".8"/><rect x="110" y="200" width="200" height="14" rx="7" fill="#fff" opacity=".6"/>
+<path d="M300 220h250a30 30 0 0 1 30 30v70a30 30 0 0 1-30 30h-40v50l-70-50H300a30 30 0 0 1-30-30v-70a30 30 0 0 1 30-30z" fill="#F59E0B" transform="translate(0 -30)"/>
+<circle cx="360" cy="285" r="12" fill="#1F2937"/><circle cx="420" cy="285" r="12" fill="#1F2937"/><circle cx="480" cy="285" r="12" fill="#1F2937"/></svg>

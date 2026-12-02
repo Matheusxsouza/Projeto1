@@ -94,7 +94,8 @@ nav a.link:hover { background: var(--surface-2); }
 .carousel { position: relative; border-radius: var(--radius); overflow: hidden; background: var(--surface); border: 1px solid var(--border); box-shadow: var(--shadow); }
 .slides { display: flex; transition: transform .5s ease; }
 .slide { min-width: 100%; }
-.slide svg { width: 100%; height: auto; aspect-ratio: 16/10; }
+.slide { margin: 0; }
+.slide img { width: 100%; height: auto; aspect-ratio: 16/10; object-fit: cover; }
 .slide figcaption { padding: 1rem 1.25rem 3.4rem; }
 .slide figcaption strong { display: block; font-size: 1.1rem; }
 .slide figcaption span { color: var(--muted); }

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Bandeira no topo de uma montanha representando o perfil líder"><defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DBEAFE"/><stop offset="1" stop-color="#FAF8F5"/></linearGradient></defs>
+<rect width="640" height="400" fill="url(#s)"/><circle cx="520" cy="90" r="38" fill="#F59E0B"/>
+<polygon points="40,360 250,130 360,250 440,170 610,360" fill="#0F766E"/><polygon points="250,130 215,170 250,160 275,180 290,160" fill="#fff"/>
+<polygon points="120,360 320,170 520,360" fill="#1D4ED8"/><path d="M320 170V70" stroke="#1F2937" stroke-width="7" stroke-linecap="round"/><path d="M320 70l76 26-76 26z" fill="#F59E0B"/>
+<circle cx="250" cy="330" r="9" fill="#1F2937"/><circle cx="285" cy="315" r="9" fill="#1F2937"/><circle cx="355" cy="318" r="9" fill="#1F2937"/></svg>
