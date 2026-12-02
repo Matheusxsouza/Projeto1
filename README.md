@@ -3,9 +3,7 @@
 Site desenvolvido como Projeto Final da disciplina **Desenvolvimento de Interfaces (2/2026)**, ministrada pelo Prof. Dr. Felipe Batista da Silva.
 
 > **Autor:** Matheus Ximenes de Souza — Engenharia de Software
-> **RA:** 22606221
-> **Link do site:** _(preencher com o link do GitHub Pages)_
-> **Repositório:** _(preencher com o link do GitHub)_
+> Link do site: https://matheusxsouza.github.io/Projeto1/
 
 ---
 
